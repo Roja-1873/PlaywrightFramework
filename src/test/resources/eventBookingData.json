@@ -1,0 +1,15 @@
+[
+  {
+    "title": "Playwright Tech Conference",
+    "description": "QA Summit",
+    "category": "Conference",
+    "city": "Hyderabad",
+    "venue": "Hitech City",
+    "dateTime": "2027-06-15T10:00",
+    "price": "1500",
+    "totalSeats": "100",
+    "fullName": "Sam",
+    "email": "sam@gmail.com",
+    "phone": "9087654321"
+  }
+]
