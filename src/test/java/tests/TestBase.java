@@ -45,7 +45,8 @@ public class TestBase {
             browser = pw.webkit().launch();
         }
         else{
-            browser = pw.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            //browser = pw.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser = pw.chromium().launch();
         }
 
         page=browser.newPage();
